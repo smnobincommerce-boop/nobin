@@ -1,0 +1,1484 @@
+﻿<?xml version="1.0" encoding="utf-8"?><Database Name="Impora" Class="DataClasses1DataContext" xmlns="http://schemas.microsoft.com/linqtosql/dbml/2007">
+  <Connection Mode="WebSettings" ConnectionString="Data Source=.;Initial Catalog=Impora;Integrated Security=True" SettingsObjectName="System.Configuration.ConfigurationManager.ConnectionStrings" SettingsPropertyName="ImporaConnectionString" Provider="System.Data.SqlClient" />
+  <Table Name="dbo.activity_tbl" Member="activity_tbls">
+    <Type Name="activity_tbl">
+      <Column Name="id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="id_user" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="date" Type="System.DateTime" DbType="Date NOT NULL" CanBeNull="false" />
+      <Column Name="time" Type="System.TimeSpan" DbType="Time" CanBeNull="true" />
+      <Column Name="des_activity" Type="System.String" DbType="NVarChar(200)" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Admin_tbl" Member="Admin_tbls">
+    <Type Name="Admin_tbl">
+      <Column Name="id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="Name" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Lastname" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Email" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Password1" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Password2" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.all_message_tbl" Member="all_message_tbls">
+    <Type Name="all_message_tbl">
+      <Column Name="id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="id_paper" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="id_ticket" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="id_project" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="id_request" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="id_user" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="id_message_head_reply" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="message" Type="System.String" DbType="NVarChar(1000)" CanBeNull="true" />
+      <Column Name="date_create" Type="System.DateTime" DbType="Date" CanBeNull="true" />
+      <Column Name="time_create" Type="System.TimeSpan" DbType="Time" CanBeNull="true" />
+      <Column Name="date_seen" Type="System.DateTime" DbType="Date" CanBeNull="true" />
+      <Column Name="time_seen" Type="System.TimeSpan" DbType="Time" CanBeNull="true" />
+      <Column Name="address_file" Type="System.String" DbType="NVarChar(1000)" CanBeNull="true" />
+      <Column Name="confirm_" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.comment_project_tbl" Member="comment_project_tbls">
+    <Type Name="comment_project_tbl">
+      <Column Name="id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="id_project" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="id_user" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="comment" Type="System.String" DbType="NVarChar(1000)" CanBeNull="true" />
+      <Column Name="date" Type="System.DateTime" DbType="Date" CanBeNull="true" />
+      <Column Name="date_shamsi" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="time" Type="System.TimeSpan" DbType="Time" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.CRM_Customer_tbl" Member="CRM_Customer_tbls">
+    <Type Name="CRM_Customer_tbl">
+      <Column Name="id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="sex" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="name" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="address" Type="System.String" DbType="NVarChar(200)" CanBeNull="true" />
+      <Column Name="phone" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="phone2" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="phone3" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.exact_url_Table" Member="exact_url_Tables">
+    <Type Name="exact_url_Table">
+      <Column Name="id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="exact_url" Type="System.String" DbType="NVarChar(1000)" CanBeNull="true" />
+      <Column Name="url_with_text" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+      <Column Name="text" Type="System.String" DbType="NVarChar(1000)" CanBeNull="true" />
+      <Column Name="folder1" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="folder2" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="name_page" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="active" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+      <Column Name="group_page" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Group_Class_Table" Member="Group_Class_Tables">
+    <Type Name="Group_Class_Table">
+      <Column Name="id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="class" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.files_tbl" Member="files_tbls">
+    <Type Name="files_tbl">
+      <Column Name="id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="date" Type="System.DateTime" DbType="Date" CanBeNull="true" />
+      <Column Name="time" Type="System.TimeSpan" DbType="Time" CanBeNull="true" />
+      <Column Name="Files" Type="System.String" DbType="NVarChar(1000)" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Grouping_tbl" Member="Grouping_tbls">
+    <Type Name="Grouping_tbl">
+      <Column Name="id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="Grouping" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.image__tbl" Member="image__tbls">
+    <Type Name="image__tbl">
+      <Column Name="id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="id_page" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="date" Type="System.DateTime" DbType="Date" CanBeNull="true" />
+      <Column Name="time" Type="System.TimeSpan" DbType="Time" CanBeNull="true" />
+      <Column Name="pic" Type="System.String" DbType="NVarChar(1000)" CanBeNull="true" />
+      <Column Name="alt" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="id_user" Type="System.Int32" DbType="Int" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.introducer_tbl" Member="introducer_tbls">
+    <Type Name="introducer_tbl">
+      <Column Name="id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="id_user" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="id_user_introducer" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="code" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="date" Type="System.DateTime" DbType="Date" CanBeNull="true" />
+      <Column Name="time" Type="System.TimeSpan" DbType="Time" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Message_to_maneger_tbl" Member="Message_to_maneger_tbls">
+    <Type Name="Message_to_maneger_tbl">
+      <Column Name="id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="name" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="phone" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="email" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="subject" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="message" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+      <Column Name="date" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="seen" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+      <Column Name="date_seen" Type="System.DateTime" DbType="Date" CanBeNull="true" />
+      <Column Name="id_user_replier" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="id_user_sender" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="id_message" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="active" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Message_user_in_paper_tbl" Member="Message_user_in_paper_tbls">
+    <Type Name="Message_user_in_paper_tbl">
+      <Column Name="id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="id_paper" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="id_user" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="id_reply" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="message" Type="System.String" DbType="NVarChar(500)" CanBeNull="true" />
+      <Column Name="date" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="time" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="comfirm" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+      <Column Name="id_staff" Type="System.Int32" DbType="Int" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Paper_group_tbl" Member="Paper_group_tbls">
+    <Type Name="Paper_group_tbl">
+      <Column Name="id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="idgrouping" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="idpaper" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="idtextforstore" Type="System.Int32" DbType="Int" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Paper_tag_tbl" Member="Paper_tag_tbls">
+    <Type Name="Paper_tag_tbl">
+      <Column Name="id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="idpaper" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="idtag" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="idtextforstore" Type="System.Int32" DbType="Int" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Paper_tbl" Member="Paper_tbls">
+    <Type Name="Paper_tbl">
+      <Column Name="id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="subject_paper" Type="System.String" DbType="NVarChar(200)" CanBeNull="true" />
+      <Column Name="num_view" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="date_publish" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="date_edit" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="refrence" Type="System.String" DbType="NVarChar(200)" CanBeNull="true" />
+      <Column Name="img" Type="System.String" DbType="NVarChar(200)" CanBeNull="true" />
+      <Column Name="id_writer" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="alt_img" Type="System.String" DbType="NVarChar(200)" CanBeNull="true" />
+      <Column Name="canonical_url" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+      <Column Name="follow" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+      <Column Name="index_" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+      <Column Name="p_description" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="publish_or_not" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="delet_" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+      <Column Name="main_group" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="abstract" Type="System.String" DbType="NVarChar(1000)" CanBeNull="true" />
+      <Column Name="news" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Price_tbl" Member="Price_tbls">
+    <Type Name="Price_tbl">
+      <Column Name="id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="id_product" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="Price" Type="System.String" DbType="NVarChar(15)" CanBeNull="true" />
+      <Column Name="Active" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+      <Column Name="Date" Type="System.DateTime" DbType="Date" CanBeNull="true" />
+      <Column Name="Time" Type="System.TimeSpan" DbType="Time" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Product_table" Member="Product_tables">
+    <Type Name="Product_table">
+      <Column Name="id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="Code_product" Type="System.String" DbType="NVarChar(10)" CanBeNull="true" />
+      <Column Name="Name_product" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Unit" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Place_deliver" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Brand" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Length" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Width" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Thickness" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Dimensions" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Mode" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="price" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="date_update" Type="System.DateTime" DbType="Date" CanBeNull="true" />
+      <Column Name="time_update" Type="System.TimeSpan" DbType="Time" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.project_tbl" Member="project_tbls">
+    <Type Name="project_tbl">
+      <Column Name="id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="id_user_creator" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="id_user_engineer" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="subject_project" Type="System.String" DbType="NVarChar(200)" CanBeNull="true" />
+      <Column Name="description" Type="System.String" DbType="NVarChar(1000)" CanBeNull="true" />
+      <Column Name="address_file" Type="System.String" DbType="NVarChar(200)" CanBeNull="true" />
+      <Column Name="date" Type="System.DateTime" DbType="Date" CanBeNull="true" />
+      <Column Name="group_" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="seen" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+      <Column Name="active" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.rating_tbl" Member="rating_tbls">
+    <Type Name="rating_tbl">
+      <Column Name="Id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="id_paper" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="rating" Type="System.Int32" DbType="Int" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.recive_link_tbl" Member="recive_link_tbls">
+    <Type Name="recive_link_tbl">
+      <Column Name="id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="id_exact_url" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="title" Type="System.String" DbType="NVarChar(200)" CanBeNull="true" />
+      <Column Name="id_second_recive_exact_url" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="id_text_for_store_steel" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="id_product" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="id_paper" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="id_news" Type="System.Int32" DbType="Int" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Record_user_visit" Member="Record_user_visits">
+    <Type Name="Record_user_visit">
+      <Column Name="id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="id_user" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="id_admin" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="Lastvisitdate" Type="System.String" DbType="NVarChar(10)" CanBeNull="true" />
+      <Column Name="Lastvisittime" Type="System.String" DbType="NVarChar(10)" CanBeNull="true" />
+      <Column Name="IP" Type="System.String" DbType="NVarChar(16)" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.record_visitors_tbl" Member="record_visitors_tbls">
+    <Type Name="record_visitors_tbl">
+      <Column Name="id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="id_address_url" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="ip" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="date" Type="System.DateTime" DbType="Date" CanBeNull="true" />
+      <Column Name="time" Type="System.TimeSpan" DbType="Time" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Request_tbl" Member="Request_tbls">
+    <Type Name="Request_tbl">
+      <Column Name="id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="subject" Type="System.String" DbType="NVarChar(150)" CanBeNull="true" />
+      <Column Name="id_user" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="datechoosecontact" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="des_service" Type="System.String" DbType="NVarChar(500)" CanBeNull="true" />
+      <Column Name="file_" Type="System.String" DbType="NVarChar(500)" CanBeNull="true" />
+      <Column Name="date_request" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="name_lastname" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="number_phone" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="active" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.seen_message_tbl" Member="seen_message_tbls">
+    <Type Name="seen_message_tbl">
+      <Column Name="id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="id_all_message" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="id_user_sender" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="id_user_reciver" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="date_send" Type="System.DateTime" DbType="Date" CanBeNull="true" />
+      <Column Name="time_send" Type="System.TimeSpan" DbType="Time" CanBeNull="true" />
+      <Column Name="date_recive" Type="System.DateTime" DbType="Date" CanBeNull="true" />
+      <Column Name="time_recive" Type="System.TimeSpan" DbType="Time" CanBeNull="true" />
+      <Column Name="seen" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+      <Column Name="send" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+      <Column Name="role_user_sender" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="role_user_rciver" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="id_request" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="id_ticket" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="id_project" Type="System.Int32" DbType="Int" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.[Staff-tbl]" Member="Staff_tbls">
+    <Type Name="Staff_tbl">
+      <Column Name="id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="Name" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Lastname" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Sex" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+      <Column Name="Single" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+      <Column Name="National_code" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Passport_code" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Date_born" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Name_father" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Phone" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Mobile" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Skill" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Field_Study" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Last_place_uni" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Degree_education" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="State" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="City" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Address" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Current_company" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Description_activity" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Tags_tbl" Member="Tags_tbls">
+    <Type Name="Tags_tbl">
+      <Column Name="id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="tag" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.tbl_relation_page_to_weblog_news" Member="tbl_relation_page_to_weblog_news">
+    <Type Name="tbl_relation_page_to_weblog_new">
+      <Column Name="id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="id_exact_url" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="main_group_weblog" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="main_group_news" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="title_show_for_weblog" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="title_show_for_news" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.tel_contact_tbl" Member="tel_contact_tbls">
+    <Type Name="tel_contact_tbl">
+      <Column Name="id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="tel_show_text" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="tel_contact_co" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="active" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Tel_internal_for_user_Table" Member="Tel_internal_for_user_Tables">
+    <Type Name="Tel_internal_for_user_Table">
+      <Column Name="id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="id_user" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="tel" Type="System.String" DbType="NVarChar(20)" CanBeNull="true" />
+      <Column Name="tel_internal" Type="System.String" DbType="NVarChar(5)" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Text_for_paper_tbl" Member="Text_for_paper_tbls">
+    <Type Name="Text_for_paper_tbl">
+      <Column Name="id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="id_paper" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="img" Type="System.String" DbType="NVarChar(200)" CanBeNull="true" />
+      <Column Name="title" Type="System.String" DbType="NVarChar(200)" CanBeNull="true" />
+      <Column Name="text" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+      <Column Name="chideman" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="alt_img" Type="System.String" DbType="NVarChar(200)" CanBeNull="true" />
+      <Column Name="video" Type="System.String" DbType="NVarChar(1000)" CanBeNull="true" />
+      <Column Name="alt_video" Type="System.String" DbType="NVarChar(200)" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Text_for_store_steel" Member="Text_for_store_steels">
+    <Type Name="Text_for_store_steel">
+      <Column Name="id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="id_tag" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="id_group" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="title_page" Type="System.String" DbType="NVarChar(200)" CanBeNull="true" />
+      <Column Name="full_text" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+      <Column Name="pic" Type="System.String" DbType="NVarChar(200)" CanBeNull="true" />
+      <Column Name="date_last_edit" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="date_publish" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Canonical_url" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+      <Column Name="follow" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+      <Column Name="index_" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+      <Column Name="name_page" Type="System.String" DbType="NVarChar(200)" CanBeNull="true" />
+      <Column Name="P_description" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="publich_or_not" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="address_" Type="System.String" DbType="NVarChar(1000)" CanBeNull="true" />
+      <Column Name="access_" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.url_tbl" Member="url_tbls">
+    <Type Name="url_tbl">
+      <Column Name="id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="url" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+      <Column Name="Summary_url" Type="System.String" DbType="NVarChar(200)" CanBeNull="true" />
+      <Column Name="ip" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="date" Type="System.DateTime" DbType="Date" CanBeNull="true" />
+      <Column Name="time" Type="System.TimeSpan" DbType="Time" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.user_education_table" Member="user_education_tables">
+    <Type Name="user_education_table">
+      <Column Name="id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="id_user" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="education" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="city" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="university" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="date_start" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="date_end" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.user_project_table" Member="user_project_tables">
+    <Type Name="user_project_table">
+      <Column Name="id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="id_user" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="company_or_project" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="description" Type="System.String" DbType="NVarChar(1000)" CanBeNull="true" />
+      <Column Name="date_start" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="date_end" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="position" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.user_skills_table" Member="user_skills_tables">
+    <Type Name="user_skills_table">
+      <Column Name="id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="id_user" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="skills" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="percent_skill" Type="System.String" DbType="NVarChar(3)" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.user_special_practical_Table" Member="user_special_practical_Tables">
+    <Type Name="user_special_practical_Table">
+      <Column Name="id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="id_user" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="id_text_for_store_steel" Type="System.Int32" DbType="Int" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.User_tbl" Member="User_tbls">
+    <Type Name="User_tbl">
+      <Column Name="id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="Name" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Lastname" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Registration_date" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Password" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Email" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Phone" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Address" Type="System.String" DbType="NVarChar(200)" CanBeNull="true" />
+      <Column Name="Post_code" Type="System.String" DbType="NVarChar(10)" CanBeNull="true" />
+      <Column Name="About_me" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+      <Column Name="Pic" Type="System.String" DbType="NVarChar(200)" CanBeNull="true" />
+      <Column Name="Lastedit" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Education" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Role" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Comfirm" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+      <Column Name="Access" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+      <Column Name="question" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="answer_to_question" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="national_code" Type="System.String" DbType="NVarChar(10)" CanBeNull="true" />
+      <Column Name="cv" Type="System.String" DbType="NVarChar(1000)" CanBeNull="true" />
+      <Column Name="personality" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+      <Column Name="economic_code" Type="System.String" DbType="NVarChar(20)" CanBeNull="true" />
+      <Column Name="project_recive_ability" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+      <Column Name="professionalism" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="show_profile" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+      <Association Name="User_tbl_ActivityLog_tbl" Member="ActivityLog_tbls" ThisKey="id" OtherKey="id_user" Type="ActivityLog_tbl" />
+      <Association Name="User_tbl_Conversation_tbl" Member="Conversation_tbls" ThisKey="id" OtherKey="user1_id" Type="Conversation_tbl" />
+      <Association Name="User_tbl_Conversation_tbl1" Member="Conversation_tbls1" ThisKey="id" OtherKey="user2_id" Type="Conversation_tbl" />
+      <Association Name="User_tbl_Message_tbl" Member="Message_tbls" ThisKey="id" OtherKey="sender_id" Type="Message_tbl" />
+    </Type>
+  </Table>
+  <Table Name="dbo.View_exact_page_Table" Member="View_exact_page_Tables">
+    <Type Name="View_exact_page_Table">
+      <Column Name="id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="id_exact_url" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="date" Type="System.DateTime" DbType="Date" CanBeNull="true" />
+      <Column Name="number_uniq_view" Type="System.String" DbType="NVarChar(6)" CanBeNull="true" />
+      <Column Name="number_view" Type="System.String" DbType="NVarChar(6)" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.User_complete_info_tbl" Member="User_complete_info_tbls">
+    <Type Name="User_complete_info_tbl">
+      <Column Name="id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="id_user" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="Landline" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="City_Province" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="National_ID_Card_Back_Code" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Date_of_Birth" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Has_token_sign" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+      <Column Name="Current_Account_Number" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Bank_Account_Number" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Sheba_Number" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="ID_Card_Image" Type="System.String" DbType="NVarChar(200)" CanBeNull="true" />
+      <Column Name="National_ID_Card_Image" Type="System.String" DbType="NVarChar(200)" CanBeNull="true" />
+      <Column Name="Back_of_National_ID_Card_Image" Type="System.String" DbType="NVarChar(200)" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Finance_tbl" Member="Finance_tbls">
+    <Type Name="Finance_tbl">
+      <Column Name="id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="id_user" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="id_Contract_or_id_Project" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="Positive" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Negative" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Description" Type="System.String" DbType="NVarChar(500)" CanBeNull="true" />
+      <Column Name="File_" Type="System.String" DbType="NVarChar(250)" CanBeNull="true" />
+      <Column Name="Active" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+      <Column Name="Type_Money" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="id_staff" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="Date_Create" Type="System.DateTime" DbType="Date" CanBeNull="true" />
+      <Column Name="Time_Create" Type="System.TimeSpan" DbType="Time" CanBeNull="true" />
+      <Column Name="Transaction_Date" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Transaction_Time" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Company_tbl" Member="Company_tbls">
+    <Type Name="Company_tbl">
+      <Column Name="id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="id_Staff" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="id_Manger" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="Date_Create" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Date_last_Edit" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Company_Name" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="Person_Name" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="Position" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Phone_Number" Type="System.String" DbType="NVarChar(20)" CanBeNull="true" />
+      <Column Name="Mobile_Number" Type="System.String" DbType="NVarChar(20)" CanBeNull="true" />
+      <Column Name="Email" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="Website" Type="System.String" DbType="NVarChar(200)" CanBeNull="true" />
+      <Column Name="Address" Type="System.String" DbType="NVarChar(500)" CanBeNull="true" />
+      <Column Name="Field_of_Activity" Type="System.String" DbType="NVarChar(200)" CanBeNull="true" />
+      <Column Name="Description" Type="System.String" DbType="NVarChar(1000)" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Project_Commerce_Log_tbl" Member="Project_Commerce_Log_tbls">
+    <Type Name="Project_Commerce_Log_tbl">
+      <Column Name="id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="id_Staff" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="id_Company" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="Project_Commerce_id" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="datecreate" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="lastdescription" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Project_Commerce_tbl" Member="Project_Commerce_tbls">
+    <Type Name="Project_Commerce_tbl">
+      <Column Name="id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="id_Staff" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="id_Manger" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="id_Company" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="Project_Name" Type="System.String" DbType="NVarChar(200)" CanBeNull="true" />
+      <Column Name="Date_Create" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="Date_last_Edit" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="Project_Description" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Reminder_tbl" Member="Reminder_tbls">
+    <Type Name="Reminder_tbl">
+      <Column Name="id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="id_staff" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="id_company" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="id_manger" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="date_remind" Type="System.DateTime" DbType="Date" CanBeNull="true" />
+      <Column Name="time_remind" Type="System.TimeSpan" DbType="Time" CanBeNull="true" />
+      <Column Name="date_create" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="title_reminder" Type="System.String" DbType="NVarChar(200)" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.ActivityLog_tbl" Member="ActivityLog_tbls">
+    <Type Name="ActivityLog_tbl">
+      <Column Name="id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="id_user" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="date" Type="System.DateTime" DbType="Date NOT NULL" CanBeNull="false" />
+      <Column Name="descriptionofday" Type="System.String" DbType="NVarChar(1000)" CanBeNull="true" />
+      <Column Name="timeopen" Type="System.TimeSpan" DbType="Time" CanBeNull="true" />
+      <Column Name="timeclose" Type="System.TimeSpan" DbType="Time" CanBeNull="true" />
+      <Column Name="followup_count" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="created_companies_count" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Association Name="User_tbl_ActivityLog_tbl" Member="User_tbl" ThisKey="id_user" OtherKey="id" Type="User_tbl" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Attachment_tbl" Member="Attachment_tbls">
+    <Type Name="Attachment_tbl">
+      <Column Name="id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="message_id" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="file_path" Type="System.String" DbType="NVarChar(200) NOT NULL" CanBeNull="false" />
+      <Column Name="file_name" Type="System.String" DbType="NVarChar(100) NOT NULL" CanBeNull="false" />
+      <Column Name="file_size" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="uploaded_date" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+      <Association Name="Message_tbl_Attachment_tbl" Member="Message_tbl" ThisKey="message_id" OtherKey="id" Type="Message_tbl" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Conversation_tbl" Member="Conversation_tbls">
+    <Type Name="Conversation_tbl">
+      <Column Name="id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="user1_id" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="user2_id" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="created_date" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+      <Column Name="last_message_date" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="is_active" Type="System.Boolean" DbType="Bit NOT NULL" CanBeNull="false" />
+      <Association Name="Conversation_tbl_Message_tbl" Member="Message_tbls" ThisKey="id" OtherKey="conversation_id" Type="Message_tbl" />
+      <Association Name="User_tbl_Conversation_tbl" Member="User_tbl" ThisKey="user1_id" OtherKey="id" Type="User_tbl" IsForeignKey="true" />
+      <Association Name="User_tbl_Conversation_tbl1" Member="User_tbl1" ThisKey="user2_id" OtherKey="id" Type="User_tbl" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Message_tbl" Member="Message_tbls">
+    <Type Name="Message_tbl">
+      <Column Name="id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="conversation_id" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="sender_id" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="message_text" Type="System.String" DbType="NVarChar(1000)" CanBeNull="true" />
+      <Column Name="sent_date" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+      <Column Name="is_read" Type="System.Boolean" DbType="Bit NOT NULL" CanBeNull="false" />
+      <Association Name="Message_tbl_Attachment_tbl" Member="Attachment_tbls" ThisKey="id" OtherKey="message_id" Type="Attachment_tbl" />
+      <Association Name="Conversation_tbl_Message_tbl" Member="Conversation_tbl" ThisKey="conversation_id" OtherKey="id" Type="Conversation_tbl" IsForeignKey="true" />
+      <Association Name="User_tbl_Message_tbl" Member="User_tbl" ThisKey="sender_id" OtherKey="id" Type="User_tbl" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Function Name="dbo.P_del_files_tbl" Method="P_del_files_tbl">
+    <Parameter Name="id" Type="System.Int32" DbType="Int" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.P_del_Grouping_tbl" Method="P_del_Grouping_tbl">
+    <Parameter Name="id" Type="System.Int32" DbType="Int" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.P_del_image__tbl" Method="P_del_image__tbl">
+    <Parameter Name="id" Type="System.Int32" DbType="Int" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.P_del_Message_user_in_paper_tbl" Method="P_del_Message_user_in_paper_tbl">
+    <Parameter Name="id" Type="System.Int32" DbType="Int" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.P_del_Paper_group_tbl" Method="P_del_Paper_group_tbl">
+    <Parameter Name="idgrouping" Type="System.Int32" DbType="Int" />
+    <Parameter Name="idtextforstore" Type="System.Int32" DbType="Int" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.P_del_Paper_tag_tbl" Method="P_del_Paper_tag_tbl">
+    <Parameter Name="idtag" Type="System.Int32" DbType="Int" />
+    <Parameter Name="idtextforstore" Type="System.Int32" DbType="Int" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.P_del_Price_tbl" Method="P_del_Price_tbl">
+    <Parameter Name="id" Type="System.Int32" DbType="Int" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.P_del_Product_table" Method="P_del_Product_table">
+    <Parameter Name="id" Type="System.Int32" DbType="Int" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.P_del_recive_link_tbl" Method="P_del_recive_link_tbl">
+    <Parameter Name="id" Type="System.Int32" DbType="Int" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.P_del_Tags_tbl" Method="P_del_Tags_tbl">
+    <Parameter Name="id" Type="System.Int32" DbType="Int" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.P_del_Tel_internal_for_user_Table" Method="P_del_Tel_internal_for_user_Table">
+    <Parameter Name="id" Type="System.Int32" DbType="Int" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.P_del_Text_for_paper_tbl" Method="P_del_Text_for_paper_tbl">
+    <Parameter Name="id" Type="System.Int32" DbType="Int" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.P_del_Text_for_store_steel" Method="P_del_Text_for_store_steel">
+    <Parameter Name="id" Type="System.Int32" DbType="Int" />
+    <Parameter Name="name_page" Type="System.String" DbType="NVarChar(200)" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.P_del_user_education_table" Method="P_del_user_education_table">
+    <Parameter Name="id" Type="System.Int32" DbType="Int" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.P_del_user_project_table" Method="P_del_user_project_table">
+    <Parameter Name="id" Type="System.Int32" DbType="Int" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.P_del_user_skills_table" Method="P_del_user_skills_table">
+    <Parameter Name="id" Type="System.Int32" DbType="Int" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.P_del_user_special_practical_Table" Method="P_del_user_special_practical_Table">
+    <Parameter Name="id" Type="System.Int32" DbType="Int" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.P_Insert_activity_tbl" Method="P_Insert_activity_tbl">
+    <Parameter Name="id_user" Type="System.Int32" DbType="Int" />
+    <Parameter Name="date" Type="System.DateTime" DbType="Date" />
+    <Parameter Name="time" Type="System.TimeSpan" DbType="Time" />
+    <Parameter Name="des_activity" Type="System.String" DbType="NVarChar(200)" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.P_Insert_all_message_tbl" Method="P_Insert_all_message_tbl">
+    <Parameter Name="id_paper" Type="System.Int32" DbType="Int" />
+    <Parameter Name="id_ticket" Type="System.Int32" DbType="Int" />
+    <Parameter Name="id_project" Type="System.Int32" DbType="Int" />
+    <Parameter Name="id_request" Type="System.Int32" DbType="Int" />
+    <Parameter Name="id_user" Type="System.Int32" DbType="Int" />
+    <Parameter Name="id_message_head_reply" Type="System.Int32" DbType="Int" />
+    <Parameter Name="message" Type="System.String" DbType="NVarChar(1000)" />
+    <Parameter Name="date_create" Type="System.DateTime" DbType="Date" />
+    <Parameter Name="time_create" Type="System.TimeSpan" DbType="Time" />
+    <Parameter Name="date_seen" Type="System.DateTime" DbType="Date" />
+    <Parameter Name="time_seen" Type="System.TimeSpan" DbType="Time" />
+    <Parameter Name="address_file" Type="System.String" DbType="NVarChar(1000)" />
+    <Parameter Name="confirm_" Type="System.Boolean" DbType="Bit" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.P_Insert_comment_project_tbl" Method="P_Insert_comment_project_tbl">
+    <Parameter Name="id_project" Type="System.Int32" DbType="Int" />
+    <Parameter Name="id_user" Type="System.Int32" DbType="Int" />
+    <Parameter Name="comment" Type="System.String" DbType="NVarChar(1000)" />
+    <Parameter Name="date" Type="System.DateTime" DbType="Date" />
+    <Parameter Name="time" Type="System.TimeSpan" DbType="Time" />
+    <Parameter Name="date_shamsi" Type="System.String" DbType="NVarChar(50)" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.P_Insert_exact_url_Table" Method="P_Insert_exact_url_Table">
+    <Parameter Name="exact_url" Type="System.String" DbType="NVarChar(1000)" />
+    <Parameter Name="url_with_text" Type="System.String" DbType="NVarChar(MAX)" />
+    <Parameter Name="text" Type="System.String" DbType="NVarChar(1000)" />
+    <Parameter Name="folder1" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="folder2" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="name_page" Type="System.String" DbType="NVarChar(100)" />
+    <Parameter Name="active" Type="System.Boolean" DbType="Bit" />
+    <Parameter Name="group_page" Type="System.String" DbType="NVarChar(50)" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.P_Insert_files_tbl" Method="P_Insert_files_tbl">
+    <Parameter Name="date" Type="System.DateTime" DbType="Date" />
+    <Parameter Name="time" Type="System.TimeSpan" DbType="Time" />
+    <Parameter Name="Files" Parameter="files" Type="System.String" DbType="NVarChar(1000)" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.P_Insert_Grouping_tbl2" Method="P_Insert_Grouping_tbl2">
+    <Parameter Name="Grouping" Parameter="grouping" Type="System.String" DbType="NVarChar(50)" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.P_Insert_image__tbl" Method="P_Insert_image__tbl">
+    <Parameter Name="id_page" Type="System.Int32" DbType="Int" />
+    <Parameter Name="date" Type="System.DateTime" DbType="Date" />
+    <Parameter Name="time" Type="System.TimeSpan" DbType="Time" />
+    <Parameter Name="pic" Type="System.String" DbType="NVarChar(1000)" />
+    <Parameter Name="alt" Type="System.String" DbType="NVarChar(300)" />
+    <Parameter Name="id_user" Type="System.Int32" DbType="Int" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.P_Insert_introducer_tbl" Method="P_Insert_introducer_tbl">
+    <Parameter Name="id_user" Type="System.Int32" DbType="Int" />
+    <Parameter Name="id_user_introducer" Type="System.Int32" DbType="Int" />
+    <Parameter Name="code" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="date" Type="System.DateTime" DbType="Date" />
+    <Parameter Name="time" Type="System.TimeSpan" DbType="Time" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.P_Insert_Message_to_maneger_tbl" Method="P_Insert_Message_to_maneger_tbl">
+    <Parameter Name="name" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="phone" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="email" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="subject" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="message" Type="System.String" DbType="NVarChar(MAX)" />
+    <Parameter Name="date" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="seen" Type="System.Boolean" DbType="Bit" />
+    <Parameter Name="date_seen" Type="System.DateTime" DbType="Date" />
+    <Parameter Name="id_user_replier" Type="System.Int32" DbType="Int" />
+    <Parameter Name="id_user_sender" Type="System.Int32" DbType="Int" />
+    <Parameter Name="id_message" Type="System.Int32" DbType="Int" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.P_Insert_Message_user_in_paper_tbl" Method="P_Insert_Message_user_in_paper_tbl">
+    <Parameter Name="id_paper" Type="System.Int32" DbType="Int" />
+    <Parameter Name="id_user" Type="System.Int32" DbType="Int" />
+    <Parameter Name="id_reply" Type="System.Int32" DbType="Int" />
+    <Parameter Name="message" Type="System.String" DbType="NVarChar(500)" />
+    <Parameter Name="date" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="time" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="comfirm" Type="System.Boolean" DbType="Bit" />
+    <Parameter Name="id_staff" Type="System.Int32" DbType="Int" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.P_Insert_Paper_group_tbl" Method="P_Insert_Paper_group_tbl">
+    <Parameter Name="idgrouping" Type="System.Int32" DbType="Int" />
+    <Parameter Name="idpaper" Type="System.Int32" DbType="Int" />
+    <Parameter Name="idtextforstore" Type="System.Int32" DbType="Int" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.P_Insert_Paper_tag_tbl" Method="P_Insert_Paper_tag_tbl">
+    <Parameter Name="idpaper" Type="System.Int32" DbType="Int" />
+    <Parameter Name="idtag" Type="System.Int32" DbType="Int" />
+    <Parameter Name="idtextforstore" Type="System.Int32" DbType="Int" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.P_Insert_Paper_tbl" Method="P_Insert_Paper_tbl">
+    <Parameter Name="subject_paper" Type="System.String" DbType="NVarChar(200)" />
+    <Parameter Name="num_view" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="date_publish" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="date_edit" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="refrence" Type="System.String" DbType="NVarChar(200)" />
+    <Parameter Name="img" Type="System.String" DbType="NVarChar(200)" />
+    <Parameter Name="id_writer" Type="System.Int32" DbType="Int" />
+    <Parameter Name="alt_img" Type="System.String" DbType="NVarChar(200)" />
+    <Parameter Name="canonical_url" Type="System.String" DbType="NVarChar(MAX)" />
+    <Parameter Name="follow" Type="System.Boolean" DbType="Bit" />
+    <Parameter Name="index_" Type="System.Boolean" DbType="Bit" />
+    <Parameter Name="p_description" Type="System.String" DbType="NVarChar(300)" />
+    <Parameter Name="publish_or_not" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="delet_" Type="System.Boolean" DbType="Bit" />
+    <Parameter Name="main_group" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="abstract" Type="System.String" DbType="NVarChar(1000)" />
+    <Parameter Name="news" Type="System.Boolean" DbType="Bit" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.P_Insert_Price_tbl" Method="P_Insert_Price_tbl">
+    <Parameter Name="id_product" Type="System.Int32" DbType="Int" />
+    <Parameter Name="Price" Parameter="price" Type="System.String" DbType="NVarChar(15)" />
+    <Parameter Name="Date" Parameter="date" Type="System.DateTime" DbType="Date" />
+    <Parameter Name="Time" Parameter="time" Type="System.TimeSpan" DbType="Time" />
+    <Parameter Name="Active" Parameter="active" Type="System.Boolean" DbType="Bit" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.P_Insert_Product_table" Method="P_Insert_Product_table">
+    <Parameter Name="Code_product" Parameter="code_product" Type="System.String" DbType="NVarChar(10)" />
+    <Parameter Name="Name_product" Parameter="name_product" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="Unit" Parameter="unit" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="Place_deliver" Parameter="place_deliver" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="Brand" Parameter="brand" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="Length" Parameter="length" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="Width" Parameter="width" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="Thickness" Parameter="thickness" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="Dimensions" Parameter="dimensions" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="Mode" Parameter="mode" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="price" Type="System.String" DbType="NVarChar(50)" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.P_Insert_project_tbl" Method="P_Insert_project_tbl">
+    <Parameter Name="id_user_creator" Type="System.Int32" DbType="Int" />
+    <Parameter Name="id_user_engineer" Type="System.Int32" DbType="Int" />
+    <Parameter Name="subject_project" Type="System.String" DbType="NVarChar(200)" />
+    <Parameter Name="description" Type="System.String" DbType="NVarChar(1000)" />
+    <Parameter Name="address_file" Type="System.String" DbType="NVarChar(200)" />
+    <Parameter Name="date" Type="System.DateTime" DbType="Date" />
+    <Parameter Name="group_" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="seen" Type="System.Boolean" DbType="Bit" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.P_Insert_rating_tbl" Method="P_Insert_rating_tbl">
+    <Parameter Name="Rating" Parameter="rating" Type="System.Int32" DbType="Int" />
+    <Parameter Name="id_paper" Type="System.Int32" DbType="Int" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.P_Insert_recive_link_tbl" Method="P_Insert_recive_link_tbl">
+    <Parameter Name="id_exact_url" Type="System.Int32" DbType="Int" />
+    <Parameter Name="title" Type="System.String" DbType="NVarChar(200)" />
+    <Parameter Name="id_second_recive_exact_url" Type="System.Int32" DbType="Int" />
+    <Parameter Name="id_text_for_store_steel" Type="System.Int32" DbType="Int" />
+    <Parameter Name="id_product" Type="System.Int32" DbType="Int" />
+    <Parameter Name="id_paper" Type="System.Int32" DbType="Int" />
+    <Parameter Name="id_news" Type="System.Int32" DbType="Int" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.P_Insert_Record_user_visit" Method="P_Insert_Record_user_visit">
+    <Parameter Name="id_user" Type="System.Int32" DbType="Int" />
+    <Parameter Name="id_admin" Type="System.Int32" DbType="Int" />
+    <Parameter Name="Lastvisitdate" Parameter="lastvisitdate" Type="System.String" DbType="NVarChar(10)" />
+    <Parameter Name="Lastvisittime" Parameter="lastvisittime" Type="System.String" DbType="NVarChar(10)" />
+    <Parameter Name="IP" Parameter="iP" Type="System.String" DbType="NVarChar(16)" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.P_Insert_record_visitors_tbl" Method="P_Insert_record_visitors_tbl">
+    <Parameter Name="id_address_url" Type="System.Int32" DbType="Int" />
+    <Parameter Name="ip" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="date" Type="System.DateTime" DbType="Date" />
+    <Parameter Name="time" Type="System.TimeSpan" DbType="Time" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.P_Insert_Request_tbl" Method="P_Insert_Request_tbl">
+    <Parameter Name="subject" Type="System.String" DbType="NVarChar(150)" />
+    <Parameter Name="id_user" Type="System.Int32" DbType="Int" />
+    <Parameter Name="datechoosecontact" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="des_service" Type="System.String" DbType="NVarChar(500)" />
+    <Parameter Name="file_" Type="System.String" DbType="NVarChar(500)" />
+    <Parameter Name="date_request" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="name_lastname" Type="System.String" DbType="NVarChar(100)" />
+    <Parameter Name="number_phone" Type="System.String" DbType="NVarChar(50)" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.P_Insert_seen_message_tbl" Method="P_Insert_seen_message_tbl">
+    <Parameter Name="id_all_message" Type="System.Int32" DbType="Int" />
+    <Parameter Name="id_user_sender" Type="System.Int32" DbType="Int" />
+    <Parameter Name="id_user_reciver" Type="System.Int32" DbType="Int" />
+    <Parameter Name="date_send" Type="System.DateTime" DbType="Date" />
+    <Parameter Name="time_send" Type="System.TimeSpan" DbType="Time" />
+    <Parameter Name="date_recive" Type="System.DateTime" DbType="Date" />
+    <Parameter Name="time_recive" Type="System.TimeSpan" DbType="Time" />
+    <Parameter Name="seen" Type="System.Boolean" DbType="Bit" />
+    <Parameter Name="send" Type="System.Boolean" DbType="Bit" />
+    <Parameter Name="role_user_sender" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="role_user_rciver" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="id_request" Type="System.Int32" DbType="Int" />
+    <Parameter Name="id_ticket" Type="System.Int32" DbType="Int" />
+    <Parameter Name="id_project" Type="System.Int32" DbType="Int" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.[P_Insert_Staff-tbl]" Method="P_Insert_Staff_tbl">
+    <Parameter Name="Name" Parameter="name" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="Lastname" Parameter="lastname" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="Sex" Parameter="sex" Type="System.Boolean" DbType="Bit" />
+    <Parameter Name="Single" Parameter="single" Type="System.Boolean" DbType="Bit" />
+    <Parameter Name="National_code" Parameter="national_code" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="Passport_code" Parameter="passport_code" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="Date_born" Parameter="date_born" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="Name_father" Parameter="name_father" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="Phone" Parameter="phone" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="Mobile" Parameter="mobile" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="Skill" Parameter="skill" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="Field_Study" Parameter="field_Study" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="Last_place_uni" Parameter="last_place_uni" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="Degree_education" Parameter="degree_education" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="State" Parameter="state" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="City" Parameter="city" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="Address" Parameter="address" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="Current_company" Parameter="current_company" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="Description_activity" Parameter="description_activity" Type="System.String" DbType="NVarChar(MAX)" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.P_Insert_Tags_tbl" Method="P_Insert_Tags_tbl">
+    <Parameter Name="tag" Type="System.String" DbType="NVarChar(50)" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.P_Insert_tbl_relation_page_to_weblog_news" Method="P_Insert_tbl_relation_page_to_weblog_news">
+    <Parameter Name="id_exact_url" Type="System.Int32" DbType="Int" />
+    <Parameter Name="main_group_weblog" Type="System.String" DbType="NVarChar(100)" />
+    <Parameter Name="main_group_news" Type="System.String" DbType="NVarChar(100)" />
+    <Parameter Name="title_show_for_weblog" Type="System.String" DbType="NVarChar(100)" />
+    <Parameter Name="title_show_for_news" Type="System.String" DbType="NVarChar(100)" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.P_Insert_Tel_internal_for_user_Table" Method="P_Insert_Tel_internal_for_user_Table">
+    <Parameter Name="id_user" Type="System.Int32" DbType="Int" />
+    <Parameter Name="tel" Type="System.String" DbType="NVarChar(20)" />
+    <Parameter Name="tel_internal" Type="System.String" DbType="NVarChar(5)" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.P_Insert_Text_for_paper_tbl" Method="P_Insert_Text_for_paper_tbl">
+    <Parameter Name="id_paper" Type="System.Int32" DbType="Int" />
+    <Parameter Name="img" Type="System.String" DbType="NVarChar(200)" />
+    <Parameter Name="title" Type="System.String" DbType="NVarChar(200)" />
+    <Parameter Name="text" Type="System.String" DbType="NVarChar(MAX)" />
+    <Parameter Name="chideman" Type="System.Int32" DbType="Int" />
+    <Parameter Name="alt_img" Type="System.String" DbType="NVarChar(200)" />
+    <Parameter Name="video" Type="System.String" DbType="NVarChar(1000)" />
+    <Parameter Name="alt_video" Type="System.String" DbType="NVarChar(200)" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.P_insert_Text_for_store_steel" Method="P_insert_Text_for_store_steel">
+    <Parameter Name="id_tag" Type="System.Int32" DbType="Int" />
+    <Parameter Name="id_group" Type="System.Int32" DbType="Int" />
+    <Parameter Name="title_page" Type="System.String" DbType="NVarChar(200)" />
+    <Parameter Name="full_text" Type="System.String" DbType="NVarChar(MAX)" />
+    <Parameter Name="pic" Type="System.String" DbType="NVarChar(200)" />
+    <Parameter Name="date_last_edit" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="date_publish" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="Canonical_url" Parameter="canonical_url" Type="System.String" DbType="NVarChar(MAX)" />
+    <Parameter Name="follow" Type="System.Boolean" DbType="Bit" />
+    <Parameter Name="index_" Type="System.Boolean" DbType="Bit" />
+    <Parameter Name="name_page" Type="System.String" DbType="NVarChar(200)" />
+    <Parameter Name="P_description" Parameter="p_description" Type="System.String" DbType="NVarChar(300)" />
+    <Parameter Name="publich_or_not" Type="System.String" DbType="NVarChar(50)" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.P_Insert_url_tbl" Method="P_Insert_url_tbl">
+    <Parameter Name="url" Type="System.String" DbType="NVarChar(MAX)" />
+    <Parameter Name="Summary_url" Parameter="summary_url" Type="System.String" DbType="NVarChar(200)" />
+    <Parameter Name="ip" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="date" Type="System.DateTime" DbType="Date" />
+    <Parameter Name="time" Type="System.TimeSpan" DbType="Time" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.P_Insert_user_education_table" Method="P_Insert_user_education_table">
+    <Parameter Name="id_user" Type="System.Int32" DbType="Int" />
+    <Parameter Name="education" Type="System.String" DbType="NVarChar(100)" />
+    <Parameter Name="city" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="university" Type="System.String" DbType="NVarChar(100)" />
+    <Parameter Name="date_start" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="date_end" Type="System.String" DbType="NVarChar(50)" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.P_Insert_user_project_table" Method="P_Insert_user_project_table">
+    <Parameter Name="id_user" Type="System.Int32" DbType="Int" />
+    <Parameter Name="company_or_project" Type="System.String" DbType="NVarChar(100)" />
+    <Parameter Name="description" Type="System.String" DbType="NVarChar(1000)" />
+    <Parameter Name="date_start" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="date_end" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="position" Type="System.String" DbType="NVarChar(50)" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.P_Insert_user_skills_table" Method="P_Insert_user_skills_table">
+    <Parameter Name="id_user" Type="System.Int32" DbType="Int" />
+    <Parameter Name="skills" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="percent_skill" Type="System.String" DbType="NVarChar(3)" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.P_Insert_user_special_practical_Table" Method="P_Insert_user_special_practical_Table">
+    <Parameter Name="id_user" Type="System.Int32" DbType="Int" />
+    <Parameter Name="id_text_for_store_steel" Type="System.Int32" DbType="Int" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.P_Insert_User_tbl" Method="P_Insert_User_tbl">
+    <Parameter Name="Name" Parameter="name" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="Lastname" Parameter="lastname" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="Registration_date" Parameter="registration_date" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="Password" Parameter="password" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="Email" Parameter="email" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="Phone" Parameter="phone" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="Address" Parameter="address" Type="System.String" DbType="NVarChar(200)" />
+    <Parameter Name="Post_code" Parameter="post_code" Type="System.String" DbType="NVarChar(10)" />
+    <Parameter Name="About_me" Parameter="about_me" Type="System.String" DbType="NVarChar(MAX)" />
+    <Parameter Name="Pic" Parameter="pic" Type="System.String" DbType="NVarChar(200)" />
+    <Parameter Name="Lastedit" Parameter="lastedit" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="Education" Parameter="education" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="Role" Parameter="role" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="Comfirm" Parameter="comfirm" Type="System.Boolean" DbType="Bit" />
+    <Parameter Name="Access" Parameter="access" Type="System.Boolean" DbType="Bit" />
+    <Parameter Name="question" Type="System.String" DbType="NVarChar(100)" />
+    <Parameter Name="answer_to_question" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="national_code" Type="System.String" DbType="NVarChar(10)" />
+    <Parameter Name="cv" Type="System.String" DbType="NVarChar(1000)" />
+    <Parameter Name="personality" Type="System.Boolean" DbType="Bit" />
+    <Parameter Name="economic_code" Type="System.String" DbType="NVarChar(20)" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.P_Insert_View_exact_page_Table" Method="P_Insert_View_exact_page_Table">
+    <Parameter Name="id_exact_url" Type="System.Int32" DbType="Int" />
+    <Parameter Name="date" Type="System.DateTime" DbType="Date" />
+    <Parameter Name="number_uniq_view" Type="System.String" DbType="NVarChar(6)" />
+    <Parameter Name="number_view" Type="System.String" DbType="NVarChar(6)" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.P_Update_exact_url_Table" Method="P_Update_exact_url_Table">
+    <Parameter Name="id" Type="System.Int32" DbType="Int" />
+    <Parameter Name="exact_url" Type="System.String" DbType="NVarChar(1000)" />
+    <Parameter Name="url_with_text" Type="System.String" DbType="NVarChar(MAX)" />
+    <Parameter Name="text" Type="System.String" DbType="NVarChar(1000)" />
+    <Parameter Name="folder1" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="folder2" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="name_page" Type="System.String" DbType="NVarChar(100)" />
+    <Parameter Name="active" Type="System.Boolean" DbType="Bit" />
+    <Parameter Name="group_page" Type="System.String" DbType="NVarChar(50)" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.P_Update_Message_to_maneger_tbl_active" Method="P_Update_Message_to_maneger_tbl_active">
+    <Parameter Name="id" Type="System.Int32" DbType="Int" />
+    <Parameter Name="active" Type="System.Boolean" DbType="Bit" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.P_Update_Message_user_in_paper_tbl_comfirm" Method="P_Update_Message_user_in_paper_tbl_comfirm">
+    <Parameter Name="id" Type="System.Int32" DbType="Int" />
+    <Parameter Name="id_paper" Type="System.Int32" DbType="Int" />
+    <Parameter Name="comfirm" Type="System.Boolean" DbType="Bit" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.P_Update_Paper_tbl" Method="P_Update_Paper_tbl">
+    <Parameter Name="id" Type="System.Int32" DbType="Int" />
+    <Parameter Name="subject_paper" Type="System.String" DbType="NVarChar(200)" />
+    <Parameter Name="num_view" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="date_publish" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="date_edit" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="refrence" Type="System.String" DbType="NVarChar(200)" />
+    <Parameter Name="img" Type="System.String" DbType="NVarChar(200)" />
+    <Parameter Name="id_writer" Type="System.Int32" DbType="Int" />
+    <Parameter Name="alt_img" Type="System.String" DbType="NVarChar(200)" />
+    <Parameter Name="canonical_url" Type="System.String" DbType="NVarChar(MAX)" />
+    <Parameter Name="follow" Type="System.Boolean" DbType="Bit" />
+    <Parameter Name="index_" Type="System.Boolean" DbType="Bit" />
+    <Parameter Name="p_description" Type="System.String" DbType="NVarChar(300)" />
+    <Parameter Name="publish_or_not" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="delet_" Type="System.Boolean" DbType="Bit" />
+    <Parameter Name="main_group" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="abstract" Type="System.String" DbType="NVarChar(1000)" />
+    <Parameter Name="news" Type="System.Boolean" DbType="Bit" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.P_Update_Price_tbl" Method="P_Update_Price_tbl">
+    <Parameter Name="id" Type="System.Int32" DbType="Int" />
+    <Parameter Name="id_product" Type="System.Int32" DbType="Int" />
+    <Parameter Name="Price" Parameter="price" Type="System.String" DbType="NVarChar(15)" />
+    <Parameter Name="Date" Parameter="date" Type="System.DateTime" DbType="Date" />
+    <Parameter Name="Time" Parameter="time" Type="System.TimeSpan" DbType="Time" />
+    <Parameter Name="Active" Parameter="active" Type="System.Boolean" DbType="Bit" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.P_Update_Product_table_price" Method="P_Update_Product_table_price">
+    <Parameter Name="id" Type="System.Int32" DbType="Int" />
+    <Parameter Name="price" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="date_update" Type="System.DateTime" DbType="Date" />
+    <Parameter Name="time_update" Type="System.TimeSpan" DbType="Time" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.P_Update_project_tbl" Method="P_Update_project_tbl">
+    <Parameter Name="id" Type="System.Int32" DbType="Int" />
+    <Parameter Name="id_user_creator" Type="System.Int32" DbType="Int" />
+    <Parameter Name="id_user_engineer" Type="System.Int32" DbType="Int" />
+    <Parameter Name="subject_project" Type="System.String" DbType="NVarChar(200)" />
+    <Parameter Name="description" Type="System.String" DbType="NVarChar(1000)" />
+    <Parameter Name="address_file" Type="System.String" DbType="NVarChar(200)" />
+    <Parameter Name="date" Type="System.DateTime" DbType="Date" />
+    <Parameter Name="group_" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="seen" Type="System.Boolean" DbType="Bit" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.P_Update_project_tbl_active" Method="P_Update_project_tbl_active">
+    <Parameter Name="id" Type="System.Int32" DbType="Int" />
+    <Parameter Name="active" Type="System.Boolean" DbType="Bit" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.P_Update_project_tbl_seen" Method="P_Update_project_tbl_seen">
+    <Parameter Name="id" Type="System.Int32" DbType="Int" />
+    <Parameter Name="seen" Type="System.Boolean" DbType="Bit" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.P_Update_Request_tbl_active" Method="P_Update_Request_tbl_active">
+    <Parameter Name="id" Type="System.Int32" DbType="Int" />
+    <Parameter Name="active" Type="System.Boolean" DbType="Bit" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.P_Update_seen_message_tbl" Method="P_Update_seen_message_tbl">
+    <Parameter Name="id" Type="System.Int32" DbType="Int" />
+    <Parameter Name="id_all_message" Type="System.Int32" DbType="Int" />
+    <Parameter Name="id_user_sender" Type="System.Int32" DbType="Int" />
+    <Parameter Name="id_user_reciver" Type="System.Int32" DbType="Int" />
+    <Parameter Name="date_send" Type="System.DateTime" DbType="Date" />
+    <Parameter Name="time_send" Type="System.TimeSpan" DbType="Time" />
+    <Parameter Name="date_recive" Type="System.DateTime" DbType="Date" />
+    <Parameter Name="time_recive" Type="System.TimeSpan" DbType="Time" />
+    <Parameter Name="seen" Type="System.Boolean" DbType="Bit" />
+    <Parameter Name="send" Type="System.Boolean" DbType="Bit" />
+    <Parameter Name="role_user_sender" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="role_user_rciver" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="id_request" Type="System.Int32" DbType="Int" />
+    <Parameter Name="id_ticket" Type="System.Int32" DbType="Int" />
+    <Parameter Name="id_project" Type="System.Int32" DbType="Int" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.[P_Update_Staff-tbl_Description_activity]" Method="P_Update_Staff_tbl_Description_activity">
+    <Parameter Name="Mobile" Parameter="mobile" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="Description_activity" Parameter="description_activity" Type="System.String" DbType="NVarChar(MAX)" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.P_UPDATE_tbl_relation_page_to_weblog_news" Method="P_UPDATE_tbl_relation_page_to_weblog_news">
+    <Parameter Name="id_exact_url" Type="System.Int32" DbType="Int" />
+    <Parameter Name="main_group_weblog" Type="System.String" DbType="NVarChar(100)" />
+    <Parameter Name="main_group_news" Type="System.String" DbType="NVarChar(100)" />
+    <Parameter Name="title_show_for_weblog" Type="System.String" DbType="NVarChar(100)" />
+    <Parameter Name="title_show_for_news" Type="System.String" DbType="NVarChar(100)" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.P_Update_tel_contact_tbl" Method="P_Update_tel_contact_tbl">
+    <Parameter Name="id" Type="System.Int32" DbType="Int" />
+    <Parameter Name="active" Type="System.Boolean" DbType="Bit" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.P_update_Text_for_paper_tbl" Method="P_update_Text_for_paper_tbl">
+    <Parameter Name="id" Type="System.Int32" DbType="Int" />
+    <Parameter Name="id_paper" Type="System.Int32" DbType="Int" />
+    <Parameter Name="img" Type="System.String" DbType="NVarChar(200)" />
+    <Parameter Name="title" Type="System.String" DbType="NVarChar(200)" />
+    <Parameter Name="text" Type="System.String" DbType="NVarChar(MAX)" />
+    <Parameter Name="chideman" Type="System.Int32" DbType="Int" />
+    <Parameter Name="alt_img" Type="System.String" DbType="NVarChar(200)" />
+    <Parameter Name="video" Type="System.String" DbType="NVarChar(1000)" />
+    <Parameter Name="alt_video" Type="System.String" DbType="NVarChar(200)" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.P_Update_Text_for_store_steel" Method="P_Update_Text_for_store_steel">
+    <Parameter Name="id" Type="System.Int32" DbType="Int" />
+    <Parameter Name="id_tag" Type="System.Int32" DbType="Int" />
+    <Parameter Name="id_group" Type="System.Int32" DbType="Int" />
+    <Parameter Name="title_page" Type="System.String" DbType="NVarChar(200)" />
+    <Parameter Name="full_text" Type="System.String" DbType="NVarChar(MAX)" />
+    <Parameter Name="pic" Type="System.String" DbType="NVarChar(200)" />
+    <Parameter Name="date_last_edit" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="date_publish" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="Canonical_url" Parameter="canonical_url" Type="System.String" DbType="NVarChar(MAX)" />
+    <Parameter Name="follow" Type="System.Boolean" DbType="Bit" />
+    <Parameter Name="index_" Type="System.Boolean" DbType="Bit" />
+    <Parameter Name="name_page" Type="System.String" DbType="NVarChar(200)" />
+    <Parameter Name="P_description" Parameter="p_description" Type="System.String" DbType="NVarChar(300)" />
+    <Parameter Name="publich_or_not" Type="System.String" DbType="NVarChar(50)" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.P_Update_url_tbl" Method="P_Update_url_tbl">
+    <Parameter Name="url" Type="System.String" DbType="NVarChar(MAX)" />
+    <Parameter Name="Summary_url" Parameter="summary_url" Type="System.String" DbType="NVarChar(200)" />
+    <Parameter Name="ip" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="date" Type="System.DateTime" DbType="Date" />
+    <Parameter Name="time" Type="System.TimeSpan" DbType="Time" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.P_Update_url_tbl_id" Method="P_Update_url_tbl_id">
+    <Parameter Name="id" Type="System.Int32" DbType="Int" />
+    <Parameter Name="ip" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="date" Type="System.DateTime" DbType="Date" />
+    <Parameter Name="time" Type="System.TimeSpan" DbType="Time" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.P_Update_user_tbl" Method="P_Update_user_tbl">
+    <Parameter Name="id" Type="System.Int32" DbType="Int" />
+    <Parameter Name="Name" Parameter="name" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="Lastname" Parameter="lastname" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="Registration_date" Parameter="registration_date" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="Password" Parameter="password" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="Email" Parameter="email" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="Phone" Parameter="phone" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="Address" Parameter="address" Type="System.String" DbType="NVarChar(200)" />
+    <Parameter Name="Post_code" Parameter="post_code" Type="System.String" DbType="NVarChar(10)" />
+    <Parameter Name="About_me" Parameter="about_me" Type="System.String" DbType="NVarChar(MAX)" />
+    <Parameter Name="Pic" Parameter="pic" Type="System.String" DbType="NVarChar(200)" />
+    <Parameter Name="Lastedit" Parameter="lastedit" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="Education" Parameter="education" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="Role" Parameter="role" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="Comfirm" Parameter="comfirm" Type="System.Boolean" DbType="Bit" />
+    <Parameter Name="Access" Parameter="access" Type="System.Boolean" DbType="Bit" />
+    <Parameter Name="question" Type="System.String" DbType="NVarChar(100)" />
+    <Parameter Name="answer_to_question" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="national_code" Type="System.String" DbType="NVarChar(10)" />
+    <Parameter Name="cv" Type="System.String" DbType="NVarChar(1000)" />
+    <Parameter Name="personality" Type="System.Boolean" DbType="Bit" />
+    <Parameter Name="economic_code" Type="System.String" DbType="NVarChar(20)" />
+    <Parameter Name="show_profile" Type="System.Boolean" DbType="Bit" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.P_Update_User_tbl_project_recive_ability" Method="P_Update_User_tbl_project_recive_ability">
+    <Parameter Name="id" Type="System.Int32" DbType="Int" />
+    <Parameter Name="project_recive_ability" Type="System.Boolean" DbType="Bit" />
+    <Parameter Name="professionalism" Type="System.String" DbType="NVarChar(50)" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.P_Update_View_exact_page_Table" Method="P_Update_View_exact_page_Table">
+    <Parameter Name="id_exact_url" Type="System.Int32" DbType="Int" />
+    <Parameter Name="date" Type="System.DateTime" DbType="Date" />
+    <Parameter Name="number_uniq_view" Type="System.String" DbType="NVarChar(6)" />
+    <Parameter Name="number_view" Type="System.String" DbType="NVarChar(6)" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.P_Insert_Finance_tbl" Method="P_Insert_Finance_tbl">
+    <Parameter Name="id_user" Type="System.Int32" DbType="Int" />
+    <Parameter Name="id_Contract_or_id_Project" Type="System.Int32" DbType="Int" />
+    <Parameter Name="Positive" Parameter="positive" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="Negative" Parameter="negative" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="Description" Parameter="description" Type="System.String" DbType="NVarChar(500)" />
+    <Parameter Name="File_" Parameter="file_" Type="System.String" DbType="NVarChar(250)" />
+    <Parameter Name="Active" Parameter="active" Type="System.Boolean" DbType="Bit" />
+    <Parameter Name="Type_Money" Parameter="type_Money" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="id_staff" Type="System.Int32" DbType="Int" />
+    <Parameter Name="Date_Create" Parameter="date_Create" Type="System.DateTime" DbType="Date" />
+    <Parameter Name="Time_Create" Parameter="time_Create" Type="System.TimeSpan" DbType="Time" />
+    <Parameter Name="Transaction_Date" Parameter="transaction_Date" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="Transaction_Time" Parameter="transaction_Time" Type="System.String" DbType="NVarChar(50)" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.P_Insert_User_complete_info_tbl" Method="P_Insert_User_complete_info_tbl">
+    <Parameter Name="id_user" Type="System.Int32" DbType="Int" />
+    <Parameter Name="Landline" Parameter="landline" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="City_Province" Parameter="city_Province" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="National_ID_Card_Back_Code" Parameter="national_ID_Card_Back_Code" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="Date_of_Birth" Parameter="date_of_Birth" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="Has_token_sign" Parameter="has_token_sign" Type="System.Boolean" DbType="Bit" />
+    <Parameter Name="Current_Account_Number" Parameter="current_Account_Number" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="Bank_Account_Number" Parameter="bank_Account_Number" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="Sheba_Number" Parameter="sheba_Number" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="ID_Card_Image" Parameter="iD_Card_Image" Type="System.String" DbType="NVarChar(200)" />
+    <Parameter Name="National_ID_Card_Image" Parameter="national_ID_Card_Image" Type="System.String" DbType="NVarChar(200)" />
+    <Parameter Name="Back_of_National_ID_Card_Image" Parameter="back_of_National_ID_Card_Image" Type="System.String" DbType="NVarChar(200)" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.P_Update_User_complete_info_tbl" Method="P_Update_User_complete_info_tbl">
+    <Parameter Name="id" Type="System.Int32" DbType="Int" />
+    <Parameter Name="id_user" Type="System.Int32" DbType="Int" />
+    <Parameter Name="Landline" Parameter="landline" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="City_Province" Parameter="city_Province" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="National_ID_Card_Back_Code" Parameter="national_ID_Card_Back_Code" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="Date_of_Birth" Parameter="date_of_Birth" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="Has_token_sign" Parameter="has_token_sign" Type="System.Boolean" DbType="Bit" />
+    <Parameter Name="Current_Account_Number" Parameter="current_Account_Number" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="Bank_Account_Number" Parameter="bank_Account_Number" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="Sheba_Number" Parameter="sheba_Number" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="ID_Card_Image" Parameter="iD_Card_Image" Type="System.String" DbType="NVarChar(200)" />
+    <Parameter Name="National_ID_Card_Image" Parameter="national_ID_Card_Image" Type="System.String" DbType="NVarChar(200)" />
+    <Parameter Name="Back_of_National_ID_Card_Image" Parameter="back_of_National_ID_Card_Image" Type="System.String" DbType="NVarChar(200)" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.usp_Update_Project_Commerce_Log" Method="usp_Update_Project_Commerce_Log">
+    <Parameter Name="id" Type="System.Int32" DbType="Int" />
+    <Parameter Name="id_Staff" Type="System.Int32" DbType="Int" />
+    <Parameter Name="id_Company" Type="System.Int32" DbType="Int" />
+    <Parameter Name="Project_Commerce_id" Parameter="project_Commerce_id" Type="System.Int32" DbType="Int" />
+    <Parameter Name="datecreate" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="lastdescription" Type="System.String" DbType="NVarChar(MAX)" />
+    <ElementType Name="usp_Update_Project_Commerce_LogResult">
+      <Column Name="RowsAffected" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+    </ElementType>
+  </Function>
+  <Function Name="dbo.usp_Update_Project_Commerce" Method="usp_Update_Project_Commerce">
+    <Parameter Name="id" Type="System.Int32" DbType="Int" />
+    <Parameter Name="id_Staff" Type="System.Int32" DbType="Int" />
+    <Parameter Name="id_Manger" Type="System.Int32" DbType="Int" />
+    <Parameter Name="id_Company" Type="System.Int32" DbType="Int" />
+    <Parameter Name="Project_Name" Parameter="project_Name" Type="System.String" DbType="NVarChar(200)" />
+    <Parameter Name="Date_Create" Parameter="date_Create" Type="System.DateTime" DbType="DateTime" />
+    <Parameter Name="Date_last_Edit" Parameter="date_last_Edit" Type="System.DateTime" DbType="DateTime" />
+    <Parameter Name="Project_Description" Parameter="project_Description" Type="System.String" DbType="NVarChar(MAX)" />
+    <ElementType Name="usp_Update_Project_CommerceResult">
+      <Column Name="RowsAffected" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+    </ElementType>
+  </Function>
+  <Function Name="dbo.usp_Update_Company" Method="usp_Update_Company">
+    <Parameter Name="id" Type="System.Int32" DbType="Int" />
+    <Parameter Name="id_Staff" Type="System.Int32" DbType="Int" />
+    <Parameter Name="id_Manger" Type="System.Int32" DbType="Int" />
+    <Parameter Name="Date_Create" Parameter="date_Create" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="Date_last_Edit" Parameter="date_last_Edit" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="Company_Name" Parameter="company_Name" Type="System.String" DbType="NVarChar(100)" />
+    <Parameter Name="Person_Name" Parameter="person_Name" Type="System.String" DbType="NVarChar(100)" />
+    <Parameter Name="Position" Parameter="position" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="Phone_Number" Parameter="phone_Number" Type="System.String" DbType="NVarChar(20)" />
+    <Parameter Name="Mobile_Number" Parameter="mobile_Number" Type="System.String" DbType="NVarChar(20)" />
+    <Parameter Name="Email" Parameter="email" Type="System.String" DbType="NVarChar(100)" />
+    <Parameter Name="Website" Parameter="website" Type="System.String" DbType="NVarChar(200)" />
+    <Parameter Name="Address" Parameter="address" Type="System.String" DbType="NVarChar(500)" />
+    <Parameter Name="Field_of_Activity" Parameter="field_of_Activity" Type="System.String" DbType="NVarChar(200)" />
+    <Parameter Name="Description" Parameter="description" Type="System.String" DbType="NVarChar(1000)" />
+    <ElementType Name="usp_Update_CompanyResult">
+      <Column Name="RowsAffected" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+    </ElementType>
+  </Function>
+  <Function Name="dbo.usp_Insert_Project_Commerce_Log" Method="usp_Insert_Project_Commerce_Log">
+    <Parameter Name="id_Staff" Type="System.Int32" DbType="Int" />
+    <Parameter Name="id_Company" Type="System.Int32" DbType="Int" />
+    <Parameter Name="Project_Commerce_id" Parameter="project_Commerce_id" Type="System.Int32" DbType="Int" />
+    <Parameter Name="datecreate" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="lastdescription" Type="System.String" DbType="NVarChar(MAX)" />
+    <ElementType Name="usp_Insert_Project_Commerce_LogResult">
+      <Column Name="NewLogID" Type="System.Decimal" DbType="Decimal(38,0)" CanBeNull="true" />
+    </ElementType>
+  </Function>
+  <Function Name="dbo.usp_Insert_Project_Commerce" Method="usp_Insert_Project_Commerce">
+    <Parameter Name="id_Staff" Type="System.Int32" DbType="Int" />
+    <Parameter Name="id_Manger" Type="System.Int32" DbType="Int" />
+    <Parameter Name="id_Company" Type="System.Int32" DbType="Int" />
+    <Parameter Name="Project_Name" Parameter="project_Name" Type="System.String" DbType="NVarChar(200)" />
+    <Parameter Name="Date_Create" Parameter="date_Create" Type="System.DateTime" DbType="DateTime" />
+    <Parameter Name="Date_last_Edit" Parameter="date_last_Edit" Type="System.DateTime" DbType="DateTime" />
+    <Parameter Name="Project_Description" Parameter="project_Description" Type="System.String" DbType="NVarChar(MAX)" />
+    <ElementType Name="usp_Insert_Project_CommerceResult">
+      <Column Name="NewProjectID" Type="System.Decimal" DbType="Decimal(38,0)" CanBeNull="true" />
+    </ElementType>
+  </Function>
+  <Function Name="dbo.usp_Insert_Company" Method="usp_Insert_Company">
+    <Parameter Name="id_Staff" Type="System.Int32" DbType="Int" />
+    <Parameter Name="id_Manger" Type="System.Int32" DbType="Int" />
+    <Parameter Name="Date_Create" Parameter="date_Create" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="Date_last_Edit" Parameter="date_last_Edit" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="Company_Name" Parameter="company_Name" Type="System.String" DbType="NVarChar(100)" />
+    <Parameter Name="Person_Name" Parameter="person_Name" Type="System.String" DbType="NVarChar(100)" />
+    <Parameter Name="Position" Parameter="position" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="Phone_Number" Parameter="phone_Number" Type="System.String" DbType="NVarChar(20)" />
+    <Parameter Name="Mobile_Number" Parameter="mobile_Number" Type="System.String" DbType="NVarChar(20)" />
+    <Parameter Name="Email" Parameter="email" Type="System.String" DbType="NVarChar(100)" />
+    <Parameter Name="Website" Parameter="website" Type="System.String" DbType="NVarChar(200)" />
+    <Parameter Name="Address" Parameter="address" Type="System.String" DbType="NVarChar(500)" />
+    <Parameter Name="Field_of_Activity" Parameter="field_of_Activity" Type="System.String" DbType="NVarChar(200)" />
+    <Parameter Name="Description" Parameter="description" Type="System.String" DbType="NVarChar(1000)" />
+    <ElementType Name="usp_Insert_CompanyResult">
+      <Column Name="NewCompanyID" Type="System.Decimal" DbType="Decimal(38,0)" CanBeNull="true" />
+    </ElementType>
+  </Function>
+  <Function Name="dbo.usp_Delete_Project_Commerce_Log" Method="usp_Delete_Project_Commerce_Log">
+    <Parameter Name="id" Type="System.Int32" DbType="Int" />
+    <ElementType Name="usp_Delete_Project_Commerce_LogResult">
+      <Column Name="RowsAffected" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+    </ElementType>
+  </Function>
+  <Function Name="dbo.usp_Delete_Project_Commerce" Method="usp_Delete_Project_Commerce">
+    <Parameter Name="id" Type="System.Int32" DbType="Int" />
+    <ElementType Name="usp_Delete_Project_CommerceResult">
+      <Column Name="RowsAffected" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+    </ElementType>
+  </Function>
+  <Function Name="dbo.usp_Delete_Company" Method="usp_Delete_Company">
+    <Parameter Name="id" Type="System.Int32" DbType="Int" />
+    <ElementType Name="usp_Delete_CompanyResult">
+      <Column Name="RowsAffected" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+    </ElementType>
+  </Function>
+  <Function Name="dbo.Reminder_Update" Method="Reminder_Update">
+    <Parameter Name="id" Type="System.Int32" DbType="Int" />
+    <Parameter Name="id_staff" Type="System.Int32" DbType="Int" />
+    <Parameter Name="id_company" Type="System.Int32" DbType="Int" />
+    <Parameter Name="id_manger" Type="System.Int32" DbType="Int" />
+    <Parameter Name="date_remind" Type="System.DateTime" DbType="Date" />
+    <Parameter Name="time_remind" Type="System.TimeSpan" DbType="Time" />
+    <Parameter Name="date_create" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="title_reminder" Type="System.String" DbType="NVarChar(200)" />
+    <ElementType Name="Reminder_UpdateResult">
+      <Column Name="ErrorNumber" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="ErrorMessage" Type="System.String" DbType="NVarChar(4000)" CanBeNull="true" />
+    </ElementType>
+  </Function>
+  <Function Name="dbo.Reminder_Insert" Method="Reminder_Insert">
+    <Parameter Name="id_staff" Type="System.Int32" DbType="Int" />
+    <Parameter Name="id_company" Type="System.Int32" DbType="Int" />
+    <Parameter Name="id_manger" Type="System.Int32" DbType="Int" />
+    <Parameter Name="date_remind" Type="System.DateTime" DbType="Date" />
+    <Parameter Name="time_remind" Type="System.TimeSpan" DbType="Time" />
+    <Parameter Name="date_create" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="title_reminder" Type="System.String" DbType="NVarChar(200)" />
+    <Parameter Name="new_id" Type="System.Int32" DbType="Int" Direction="InOut" />
+    <ElementType Name="Reminder_InsertResult">
+      <Column Name="ErrorNumber" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="ErrorMessage" Type="System.String" DbType="NVarChar(4000)" CanBeNull="true" />
+    </ElementType>
+  </Function>
+  <Function Name="dbo.Reminder_Delete" Method="Reminder_Delete">
+    <Parameter Name="id" Type="System.Int32" DbType="Int" />
+    <ElementType Name="Reminder_DeleteResult">
+      <Column Name="ErrorNumber" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="ErrorMessage" Type="System.String" DbType="NVarChar(4000)" CanBeNull="true" />
+    </ElementType>
+  </Function>
+  <Function Name="dbo.P_Insert_ActivityLog" Method="P_Insert_ActivityLog">
+    <Parameter Name="id_user" Type="System.Int32" DbType="Int" />
+    <Parameter Name="date" Type="System.DateTime" DbType="Date" />
+    <Parameter Name="descriptionofday" Type="System.String" DbType="NVarChar(1000)" />
+    <Parameter Name="timeopen" Type="System.TimeSpan" DbType="Time" />
+    <Parameter Name="timeclose" Type="System.TimeSpan" DbType="Time" />
+    <Parameter Name="followup_count" Type="System.Int32" DbType="Int" />
+    <Parameter Name="created_companies_count" Type="System.Int32" DbType="Int" />
+    <Parameter Name="new_id" Type="System.Int32" DbType="Int" Direction="InOut" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.Attachment_Insert" Method="Attachment_Insert">
+    <Parameter Name="message_id" Type="System.Int32" DbType="Int" />
+    <Parameter Name="file_path" Type="System.String" DbType="NVarChar(200)" />
+    <Parameter Name="file_name" Type="System.String" DbType="NVarChar(100)" />
+    <Parameter Name="file_size" Type="System.Int32" DbType="Int" />
+    <Parameter Name="uploaded_date" Type="System.DateTime" DbType="DateTime" />
+    <Parameter Name="new_id" Type="System.Int32" DbType="Int" Direction="InOut" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.Attachment_Update" Method="Attachment_Update">
+    <Parameter Name="id" Type="System.Int32" DbType="Int" />
+    <Parameter Name="file_path" Type="System.String" DbType="NVarChar(200)" />
+    <Parameter Name="file_name" Type="System.String" DbType="NVarChar(100)" />
+    <Parameter Name="file_size" Type="System.Int32" DbType="Int" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.Conversation_Insert" Method="Conversation_Insert">
+    <Parameter Name="user1_id" Type="System.Int32" DbType="Int" />
+    <Parameter Name="user2_id" Type="System.Int32" DbType="Int" />
+    <Parameter Name="created_date" Type="System.DateTime" DbType="DateTime" />
+    <Parameter Name="is_active" Type="System.Boolean" DbType="Bit" />
+    <Parameter Name="new_id" Type="System.Int32" DbType="Int" Direction="InOut" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.Conversation_Update" Method="Conversation_Update">
+    <Parameter Name="id" Type="System.Int32" DbType="Int" />
+    <Parameter Name="last_message_date" Type="System.DateTime" DbType="DateTime" />
+    <Parameter Name="is_active" Type="System.Boolean" DbType="Bit" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.Message_Insert" Method="Message_Insert">
+    <Parameter Name="conversation_id" Type="System.Int32" DbType="Int" />
+    <Parameter Name="sender_id" Type="System.Int32" DbType="Int" />
+    <Parameter Name="message_text" Type="System.String" DbType="NVarChar(1000)" />
+    <Parameter Name="sent_date" Type="System.DateTime" DbType="DateTime" />
+    <Parameter Name="is_read" Type="System.Boolean" DbType="Bit" />
+    <Parameter Name="new_id" Type="System.Int32" DbType="Int" Direction="InOut" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.Message_Update" Method="Message_Update">
+    <Parameter Name="id" Type="System.Int32" DbType="Int" />
+    <Parameter Name="message_text" Type="System.String" DbType="NVarChar(1000)" />
+    <Parameter Name="is_read" Type="System.Boolean" DbType="Bit" />
+    <Return Type="System.Int32" />
+  </Function>
+</Database>
