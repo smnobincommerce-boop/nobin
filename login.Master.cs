@@ -5,11 +5,10 @@ using System.Web;
 using System.Web.UI;
 using System.Web.UI.WebControls;
 
-namespace WebApplicationImpora2222025
+namespace WebApplicationImpora2222025.account
 {
     public partial class login : System.Web.UI.MasterPage
     {
-     
         //protected void Page_LoadComplete(object sender, EventArgs e)
         //{
         //    DataClasses1DataContext Db = new DataClasses1DataContext();
@@ -83,24 +82,24 @@ namespace WebApplicationImpora2222025
         }
         protected void Page_Load(object sender, EventArgs e)
         {
-            string url = HttpContext.Current.Request.Url.AbsoluteUri;
-            // http://localhost:1302/TESTERS/Default6.aspx
-            if (url.StartsWith("http://www."))
-            {
-                Response.Redirect(url.Replace("http://www.", "https://"));
-            }
-            else if (url.StartsWith("http://"))
-            {
-                Response.Redirect(url.Replace("http://", "https://"));
-            }
-            else if (url.StartsWith("https://www."))
-            {
-                Response.Redirect(url.Replace("https://www.", "https://"));
-            }
+            //string url = HttpContext.Current.Request.Url.AbsoluteUri;
+            //// http://localhost:1302/TESTERS/Default6.aspx
+            //if (url.StartsWith("http://www."))
+            //{
+            //    Response.Redirect(url.Replace("http://www.", "https://"));
+            //}
+            //else if (url.StartsWith("http://"))
+            //{
+            //    Response.Redirect(url.Replace("http://", "https://"));
+            //}
+            //else if (url.StartsWith("https://www."))
+            //{
+            //    Response.Redirect(url.Replace("https://www.", "https://"));
+            //}
             //////////string path = HttpContext.Current.Request.Url.AbsolutePath;
             /////////// TESTERS / Default6.aspx
             //DataClasses1DataContext Db = new DataClasses1DataContext();
-            
+
             //Db.P_Insert_url_tbl(url, code(), GetUserIp(), DateTime.Now.Date, DateTime.Now.TimeOfDay);
 
         }

@@ -7,7 +7,7 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-namespace WebApplicationImpora2222025 {
+namespace WebApplicationImpora2222025.account {
     
     
     public partial class login {
